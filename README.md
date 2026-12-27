@@ -2,7 +2,9 @@
 
 ![Bounce It](Assets/Sprites/bounce_it_logo1.png)
 
-Unity ile yapılmış 2D bir bulmaca oyunu. Topu doğru yöne fırlat, duvarlardan sektir ve sekme hakkın bitmeden bitişe ulaş.
+Unity ile yapılmış 2D bir oyun. Topu doğru yöne fırlat, duvarlardan sektir ve sekme hakkın bitmeden bitişe ulaş.
+
+**[Oyunu tarayıcında oyna (itch.io)](https://mrczor.itch.io/bounce-it)**
 
 ## Nasıl oynanır
 

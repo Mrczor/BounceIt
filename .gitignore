@@ -1,0 +1,51 @@
+# Unity'nin yeniden oluşturduğu klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Build çıktıları
+/[Bb]uild/
+/[Bb]uilds/
+/Data/
+*.apk
+*.aab
+*.unitypackage
+*.symbols.zip
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# İmza anahtarları ve servis ayarları
+*.keystore
+*.jks
+google-services*.json
+GoogleService-Info.plist
+.env
+
+# Kapatılan mobil eklentiler (yerel yedek)
+/_KapatilanMobil/
+
+# Oyunda kullanılmayan görsel
+/Assets/Sprites/WhatsApp Image*
+
+# Editör dosyaları
+.vs/
+.vscode/
+.idea/
+.vsconfig
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pdb
+*.mdb
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
